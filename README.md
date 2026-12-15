@@ -24,9 +24,7 @@ The voiceover follows the same order: breaking the habit after two days, a group
 
 ## Stills
 
-| | |
-| --- | --- |
-| <img src="stills/weekly-table.jpg" width="300" alt="The weekly table: the five prayers and the sunnah, one column per day"> | <img src="stills/end-card.jpg" width="300" alt="The closing card: Sohba, free, and sohba.rf.gd"> |
+<p align="center"><img src="stills/weekly-table.jpg" width="300" alt="The weekly table: the five prayers and the sunnah, one column per day"> <img src="stills/end-card.jpg" width="300" alt="The closing card: Sohba, free, and sohba.rf.gd"></p>
 
 ## The app
 

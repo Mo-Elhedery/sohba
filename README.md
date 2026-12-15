@@ -4,7 +4,7 @@ An Arabic web app where friends and family keep up with the five prayers and the
 
 [Open the app](https://sohba.rf.gd/)
 
-![Sohba: the weekly table](assets/weekly-table.png)
+![Sohba: the weekly table](assets/overview.jpg)
 
 ## What it does
 
